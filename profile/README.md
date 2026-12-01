@@ -27,6 +27,7 @@
 
 | 專案 / 儲存庫 | 權限 | 角色與定位 | 說明 |
 | :--- | :---: | :--- | :--- |
+| [**AnimalSpeaker-releases**](https://github.com/opo200tw/AnimalSpeaker-releases) | 🌐 開源 | **產品韌體正本（Canonical）** | Firmware release images for the AnimalSpeaker game call (HandUnit and Speaker) |
 | [**GPM4_Platform_Code_V1.0.3_Release2**](https://github.com/opo200tw/GPM4_Platform_Code_V1.0.3_Release2) | 🔒 私有 | **SDK 歷史快照** | GeneralPlus GPM4 晶片平台 SDK 歷史版本快照（V1.0.3 Release 2） |
 | [**UM-GPM4**](https://github.com/opo200tw/UM-GPM4) | 🔒 私有 | **平台對照庫（Platform Umbrella）** | GeneralPlus GPM47XXA 原廠 SDK 多版本（v1.0.3, v1.0.4-release）鏡像與 Meson 工具鏈對照庫 |
 | [**UM-GPM4-AnimalSpeaker**](https://github.com/opo200tw/UM-GPM4-AnimalSpeaker) | 🔒 私有 | **產品韌體正本（Canonical）** | 雙機式動物呼叫器產品韌體正本（HandUnit + Speaker + Bootloader + BLE 通訊協定） |
