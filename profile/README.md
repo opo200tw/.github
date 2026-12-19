@@ -63,8 +63,6 @@
 | [**UM-ND52L15-HeartMath**](https://github.com/opo200tw/UM-ND52L15-HeartMath) | 私有 | **HeartMath 產品韌體正本** | Nordic nRF54L15 之 HeartMath 專案韌體（在新平台重現舊產品 BLE 行為） |
 | [**UM-odi-neurotek-ble-system**](https://github.com/opo200tw/UM-odi-neurotek-ble-system) | 私有 | **系統整合工作區（Umbrella Workspace）** | ODI Neurotek BLE 心理治療系統 Umbrella 工作區（EMDR 治療設備韌體與軟體整合） |
 | [**UM-odi-neurotek-ble-system-doc**](https://github.com/opo200tw/UM-odi-neurotek-ble-system-doc) | 私有 | **系統文件** | Documentation for the ODI Neurotek BLE system (submodule of UM-odi-neurotek-ble-system) |
-| [**odi-neurotek-ble-system-fw**](https://github.com/opo200tw/odi-neurotek-ble-system-fw) | 私有 | **醫療設備系統韌體（Zephyr / NCS）** | Mirror of DeepSea-Developments/odi-neurotek-ble-system-fw (read-only vendor source) |
-| [**odi-neurotek-ble-system-sw**](https://github.com/opo200tw/odi-neurotek-ble-system-sw) | 私有 | **跨平台應用軟體（Flutter App）** | Mirror of DeepSea-Developments/odi-neurotek-ble-system-sw (read-only vendor source) |
 
 ---
 
@@ -125,5 +123,7 @@
 | [**electron-vue3-serial**](https://github.com/opo200tw/electron-vue3-serial) | 私有 | [Deprecated] 早期基於 Electron + Vue 3 開發之跨平台序列埠除錯終端，已封存 |
 | [**electron-vue3-serial-**](https://github.com/opo200tw/electron-vue3-serial-) | 私有 | [Deprecated] 早期 Electron + Vue 3 序列埠通訊專案分支，已封存 |
 | [**inner_tool**](https://github.com/opo200tw/inner_tool) | 開源 | [Deprecated] 早期內部原始碼格式化與代碼處理工具，已封存 |
+| [**odi-neurotek-ble-system-fw**](https://github.com/opo200tw/odi-neurotek-ble-system-fw) | 私有 | Mirror of DeepSea-Developments/odi-neurotek-ble-system-fw (read-only vendor source) |
+| [**odi-neurotek-ble-system-sw**](https://github.com/opo200tw/odi-neurotek-ble-system-sw) | 私有 | Mirror of DeepSea-Developments/odi-neurotek-ble-system-sw (read-only vendor source) |
 | [**stm32pio-f723**](https://github.com/opo200tw/stm32pio-f723) | 私有 | [Deprecated] STM32F723 晶片 PlatformIO 韌體專案與驅動架構，已封存 |
 | [**test_tool**](https://github.com/opo200tw/test_tool) | 私有 | [Deprecated] 早期測試輔助自動化腳本，已封存 |
